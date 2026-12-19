@@ -9,7 +9,7 @@ This project implements a Retrieval-Augmented Generation (RAG) system that proce
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/0Xuser100/AI-Powered-HIS-Customer-Services.git
+   git clone https://github.com/mahmoud-abdelhamid-ai/AI-Powered-HIS-Customer-Services.git
    cd AI-Powered-HIS-Customer-Services
    ```
 
